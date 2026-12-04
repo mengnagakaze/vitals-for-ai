@@ -1,0 +1,27 @@
+{
+  "name": "vitals-for-ai",
+  "version": "1.0.0",
+  "description": "Self-hostable server for the Vitals for AI iOS app: encrypted Apple Health summaries behind a remote MCP endpoint.",
+  "scripts": {
+    "dev": "wrangler dev --port 8787 --local-upstream localhost:8787",
+    "deploy": "wrangler deploy",
+    "deploy:official": "wrangler deploy -c wrangler.official.jsonc",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@cloudflare/workers-oauth-provider": "^1.4.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "qrcode-generator": "^2.0.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.169.1"
+  },
+  "private": true
+}
